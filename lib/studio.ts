@@ -28,7 +28,7 @@ export type ArticleRecord = {
   body: string;
   hero_image: string;
   hero_alt: string;
-  publish_date: string;
+  publish_date: string | null;
   seo_title: string;
   meta_description: string;
   canonical: string;
